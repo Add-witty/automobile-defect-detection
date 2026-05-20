@@ -1,0 +1,7 @@
+{
+    "Electrical Defect": 0,
+    "Assembly Defect": 1,
+    "Surface Defect": 2,
+    "Structural Defect": 3,
+    "Mechanical Defect": 4
+}

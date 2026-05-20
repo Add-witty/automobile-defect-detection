@@ -1,0 +1,201 @@
+Report ID,Date,Defect Description,Category,Severity,Production Line,Downtime (Minutes),Supervisor Names
+1001,01-01-2024,Broken weld joints in frame,Structural Defect,Low,Line B,219,Olivia Taylor
+1002,02-01-2024,Paint peeling off component,Surface Defect,Medium,Line C,276,Emma Martinez
+1003,03-01-2024,Loose pipe connections,Mechanical Defect,Low,Line A,116,Emma Martinez
+1004,04-01-2024,Excessive vibration in machinery,Mechanical Defect,Low,Line D,241,John Doe
+1005,05-01-2024,Defective packaging seal,Assembly Defect,Medium,Line A,246,Emma Martinez
+1006,06-01-2024,Defective packaging seal,Assembly Defect,Low,Line C,300,Noah Lee
+1007,07-01-2024,Excessive vibration in machinery,Mechanical Defect,Medium,Line C,40,Ava Garcia
+1008,08-01-2024,Loose fittings in hydraulic system,Structural Defect,Low,Line A,244,Emma Martinez
+1009,09-01-2024,Bent metal rods in frame,Structural Defect,High,Line E,214,Emily Smith
+1010,10-01-2024,Defective packaging seal,Assembly Defect,Low,Line B,237,Emma Martinez
+1011,11-01-2024,Excessive vibration in machinery,Mechanical Defect,Medium,Line E,292,Emily Smith
+1012,12-01-2024,Unstable robotic arm movement,Mechanical Defect,High,Line C,144,Michael Johnson
+1013,13-01-2024,Unstable robotic arm movement,Mechanical Defect,Low,Line A,65,John Doe
+1014,14-01-2024,Conveyor belt jammed,Assembly Defect,High,Line B,111,Michael Johnson
+1015,15-01-2024,Leaking coolant system,Mechanical Defect,Low,Line A,36,Sophia White
+1016,16-01-2024,Broken weld joints in frame,Structural Defect,Low,Line C,54,Emma Martinez
+1017,17-01-2024,Chipped edges on plastic casing,Surface Defect,Low,Line D,66,Sophia White
+1018,18-01-2024,Surface cracks on metal sheet,Surface Defect,Medium,Line B,232,Sophia White
+1019,19-01-2024,Overheated motor,Mechanical Defect,High,Line B,17,Emma Martinez
+1020,20-01-2024,Bent metal rods in frame,Structural Defect,Low,Line A,114,Sophia White
+1021,21-01-2024,Loose pipe connections,Mechanical Defect,Medium,Line B,55,Ava Garcia
+1022,22-01-2024,Missing screws in assembly,Assembly Defect,High,Line A,93,James Brown
+1023,23-01-2024,Loose fittings in hydraulic system,Structural Defect,Medium,Line C,116,Olivia Taylor
+1024,24-01-2024,Leaking coolant system,Mechanical Defect,High,Line C,19,Sophia White
+1025,25-01-2024,Misaligned conveyor belt,Assembly Defect,Medium,Line A,141,Olivia Taylor
+1026,26-01-2024,Paint peeling off component,Surface Defect,Medium,Line E,191,Sophia White
+1027,27-01-2024,Defective packaging seal,Assembly Defect,Medium,Line B,128,Emily Smith
+1028,28-01-2024,Excessive vibration in machinery,Mechanical Defect,Medium,Line C,168,Emily Smith
+1029,29-01-2024,Unstable robotic arm movement,Mechanical Defect,Low,Line C,189,James Brown
+1030,30-01-2024,Chipped edges on plastic casing,Surface Defect,Medium,Line D,87,Emily Smith
+1031,31-01-2024,Unstable robotic arm movement,Mechanical Defect,Low,Line E,221,Olivia Taylor
+1032,01-02-2024,Broken weld joints in frame,Structural Defect,Medium,Line C,197,Liam Wilson
+1033,02-02-2024,Defective circuit board,Electrical Defect,Medium,Line C,154,Michael Johnson
+1034,03-02-2024,Corroded electrical wiring,Electrical Defect,Low,Line B,259,Liam Wilson
+1035,04-02-2024,Leaking coolant system,Mechanical Defect,High,Line B,47,Olivia Taylor
+1036,05-02-2024,Loose fittings in hydraulic system,Structural Defect,Medium,Line C,53,Olivia Taylor
+1037,06-02-2024,Sensor failure in automation system,Electrical Defect,High,Line D,300,Sophia White
+1038,07-02-2024,Misaligned conveyor belt,Assembly Defect,Medium,Line E,280,Noah Lee
+1039,08-02-2024,Chipped edges on plastic casing,Surface Defect,High,Line E,298,Emily Smith
+1040,09-02-2024,Defective packaging seal,Assembly Defect,Medium,Line C,126,Liam Wilson
+1041,10-02-2024,Bent metal rods in frame,Structural Defect,Medium,Line D,27,Emma Martinez
+1042,11-02-2024,Broken weld joints in frame,Structural Defect,Low,Line C,164,Liam Wilson
+1043,12-02-2024,Corroded electrical wiring,Electrical Defect,Medium,Line C,30,Michael Johnson
+1044,13-02-2024,Defective packaging seal,Assembly Defect,Low,Line A,90,Noah Lee
+1045,14-02-2024,Overheated motor,Mechanical Defect,Medium,Line B,79,Emily Smith
+1046,15-02-2024,Corroded electrical wiring,Electrical Defect,Medium,Line C,106,Michael Johnson
+1047,16-02-2024,Corroded electrical wiring,Electrical Defect,Medium,Line B,209,Emma Martinez
+1048,17-02-2024,Missing screws in assembly,Assembly Defect,Low,Line C,287,Olivia Taylor
+1049,18-02-2024,Corroded electrical wiring,Electrical Defect,Medium,Line E,164,James Brown
+1050,19-02-2024,Defective circuit board,Electrical Defect,High,Line C,71,Ava Garcia
+1051,20-02-2024,Missing screws in assembly,Assembly Defect,High,Line D,22,James Brown
+1052,21-02-2024,Missing screws in assembly,Assembly Defect,High,Line A,87,Olivia Taylor
+1053,22-02-2024,Corroded electrical wiring,Electrical Defect,Medium,Line A,171,Ava Garcia
+1054,23-02-2024,Sensor failure in automation system,Electrical Defect,High,Line C,243,Noah Lee
+1055,24-02-2024,Bent metal rods in frame,Structural Defect,High,Line E,259,James Brown
+1056,25-02-2024,Surface cracks on metal sheet,Surface Defect,High,Line A,100,Noah Lee
+1057,26-02-2024,Chipped edges on plastic casing,Surface Defect,Low,Line B,257,Emma Martinez
+1058,27-02-2024,Paint peeling off component,Surface Defect,High,Line D,124,Noah Lee
+1059,28-02-2024,Defective circuit board,Electrical Defect,High,Line C,258,Emily Smith
+1060,29-02-2024,Improperly welded joints,Structural Defect,Low,Line D,148,Emma Martinez
+1061,01-03-2024,Missing screws in assembly,Assembly Defect,Low,Line A,240,James Brown
+1062,02-03-2024,Paint peeling off component,Surface Defect,Low,Line C,216,James Brown
+1063,03-03-2024,Sensor failure in automation system,Electrical Defect,Low,Line B,62,John Doe
+1064,04-03-2024,Missing screws in assembly,Assembly Defect,Medium,Line E,177,Olivia Taylor
+1065,05-03-2024,Missing screws in assembly,Assembly Defect,Medium,Line A,145,John Doe
+1066,06-03-2024,Conveyor belt jammed,Assembly Defect,Low,Line D,193,Olivia Taylor
+1067,07-03-2024,Loose pipe connections,Mechanical Defect,High,Line C,98,Sophia White
+1068,08-03-2024,Paint peeling off component,Surface Defect,Low,Line C,22,Emily Smith
+1069,09-03-2024,Bent metal rods in frame,Structural Defect,Low,Line D,231,Noah Lee
+1070,10-03-2024,Conveyor belt jammed,Assembly Defect,Medium,Line D,91,Emma Martinez
+1071,11-03-2024,Misaligned conveyor belt,Assembly Defect,Low,Line E,105,Olivia Taylor
+1072,12-03-2024,Conveyor belt jammed,Assembly Defect,High,Line A,192,Emma Martinez
+1073,13-03-2024,Loose pipe connections,Mechanical Defect,Low,Line B,51,Emma Martinez
+1074,14-03-2024,Conveyor belt jammed,Assembly Defect,Medium,Line D,165,James Brown
+1075,15-03-2024,Paint peeling off component,Surface Defect,Medium,Line B,20,Michael Johnson
+1076,16-03-2024,Paint peeling off component,Surface Defect,Medium,Line D,244,Sophia White
+1077,17-03-2024,Loose pipe connections,Mechanical Defect,High,Line E,198,Emma Martinez
+1078,18-03-2024,Electrical short circuit in panel,Electrical Defect,Low,Line D,282,Ava Garcia
+1079,19-03-2024,Misaligned conveyor belt,Assembly Defect,High,Line B,172,Olivia Taylor
+1080,20-03-2024,Electrical short circuit in panel,Electrical Defect,Medium,Line C,142,Ava Garcia
+1081,21-03-2024,Defective circuit board,Electrical Defect,Low,Line A,174,Emma Martinez
+1082,22-03-2024,Corroded electrical wiring,Electrical Defect,High,Line A,11,Sophia White
+1083,23-03-2024,Misaligned conveyor belt,Assembly Defect,Low,Line E,226,Emily Smith
+1084,24-03-2024,Defective packaging seal,Assembly Defect,Low,Line E,101,James Brown
+1085,25-03-2024,Leaking coolant system,Mechanical Defect,Low,Line E,256,John Doe
+1086,26-03-2024,Paint peeling off component,Surface Defect,Medium,Line E,213,Ava Garcia
+1087,27-03-2024,Broken weld joints in frame,Structural Defect,High,Line A,237,Noah Lee
+1088,28-03-2024,Conveyor belt jammed,Assembly Defect,Low,Line A,221,Liam Wilson
+1089,29-03-2024,Overheated motor,Mechanical Defect,Medium,Line A,38,Ava Garcia
+1090,30-03-2024,Bent metal rods in frame,Structural Defect,Low,Line E,14,Liam Wilson
+1091,31-03-2024,Defective circuit board,Electrical Defect,High,Line E,48,John Doe
+1092,01-04-2024,Sensor failure in automation system,Electrical Defect,Low,Line A,242,Liam Wilson
+1093,02-04-2024,Defective circuit board,Electrical Defect,Medium,Line D,187,Emily Smith
+1094,03-04-2024,Improperly welded joints,Structural Defect,High,Line E,88,Emily Smith
+1095,04-04-2024,Surface cracks on metal sheet,Surface Defect,High,Line C,72,Michael Johnson
+1096,05-04-2024,Loose pipe connections,Mechanical Defect,Medium,Line A,271,Emma Martinez
+1097,06-04-2024,Loose pipe connections,Mechanical Defect,Medium,Line C,105,Emily Smith
+1098,07-04-2024,Excessive vibration in machinery,Mechanical Defect,High,Line D,159,Noah Lee
+1099,08-04-2024,Surface cracks on metal sheet,Surface Defect,High,Line C,116,James Brown
+1100,09-04-2024,Misaligned conveyor belt,Assembly Defect,High,Line A,10,Emily Smith
+1101,10-04-2024,Unstable robotic arm movement,Mechanical Defect,High,Line A,257,Emily Smith
+1102,11-04-2024,Missing screws in assembly,Assembly Defect,Medium,Line C,95,James Brown
+1103,12-04-2024,Overheated motor,Mechanical Defect,High,Line C,256,Olivia Taylor
+1104,13-04-2024,Overheated motor,Mechanical Defect,Medium,Line E,132,Emma Martinez
+1105,14-04-2024,Leaking coolant system,Mechanical Defect,Low,Line E,184,Emily Smith
+1106,15-04-2024,Corroded electrical wiring,Electrical Defect,Low,Line D,205,Olivia Taylor
+1107,16-04-2024,Overheated motor,Mechanical Defect,Medium,Line A,15,Noah Lee
+1108,17-04-2024,Defective packaging seal,Assembly Defect,Low,Line E,43,John Doe
+1109,18-04-2024,Unstable robotic arm movement,Mechanical Defect,High,Line B,267,Sophia White
+1110,19-04-2024,Loose fittings in hydraulic system,Structural Defect,High,Line E,28,Sophia White
+1111,20-04-2024,Overheated motor,Mechanical Defect,Low,Line D,285,Emma Martinez
+1112,21-04-2024,Bent metal rods in frame,Structural Defect,High,Line E,256,Noah Lee
+1113,22-04-2024,Unstable robotic arm movement,Mechanical Defect,Medium,Line A,241,John Doe
+1114,23-04-2024,Bent metal rods in frame,Structural Defect,High,Line E,163,Emily Smith
+1115,24-04-2024,Bent metal rods in frame,Structural Defect,Low,Line C,141,Noah Lee
+1116,25-04-2024,Broken weld joints in frame,Structural Defect,Medium,Line E,233,James Brown
+1117,26-04-2024,Loose pipe connections,Mechanical Defect,Low,Line D,271,John Doe
+1118,27-04-2024,Unstable robotic arm movement,Mechanical Defect,Medium,Line A,272,Noah Lee
+1119,28-04-2024,Defective circuit board,Electrical Defect,High,Line A,67,Liam Wilson
+1120,29-04-2024,Defective circuit board,Electrical Defect,Low,Line B,43,Michael Johnson
+1121,30-04-2024,Surface cracks on metal sheet,Surface Defect,Low,Line D,97,Emily Smith
+1122,01-05-2024,Loose pipe connections,Mechanical Defect,Low,Line D,259,Olivia Taylor
+1123,02-05-2024,Corroded electrical wiring,Electrical Defect,Low,Line D,157,John Doe
+1124,03-05-2024,Overheated motor,Mechanical Defect,High,Line D,188,Liam Wilson
+1125,04-05-2024,Loose pipe connections,Mechanical Defect,Low,Line A,135,Sophia White
+1126,05-05-2024,Missing screws in assembly,Assembly Defect,High,Line D,268,Emma Martinez
+1127,06-05-2024,Unstable robotic arm movement,Mechanical Defect,Medium,Line D,115,James Brown
+1128,07-05-2024,Conveyor belt jammed,Assembly Defect,High,Line B,256,John Doe
+1129,08-05-2024,Overheated motor,Mechanical Defect,High,Line C,25,Michael Johnson
+1130,09-05-2024,Improperly welded joints,Structural Defect,Medium,Line D,86,Ava Garcia
+1131,10-05-2024,Corroded electrical wiring,Electrical Defect,High,Line E,267,Ava Garcia
+1132,11-05-2024,Excessive vibration in machinery,Mechanical Defect,Medium,Line C,220,Olivia Taylor
+1133,12-05-2024,Defective circuit board,Electrical Defect,High,Line E,150,Michael Johnson
+1134,13-05-2024,Improperly welded joints,Structural Defect,High,Line C,154,Liam Wilson
+1135,14-05-2024,Misaligned conveyor belt,Assembly Defect,Low,Line A,13,Sophia White
+1136,15-05-2024,Loose fittings in hydraulic system,Structural Defect,Medium,Line E,276,Michael Johnson
+1137,16-05-2024,Corroded electrical wiring,Electrical Defect,Low,Line E,98,James Brown
+1138,17-05-2024,Paint peeling off component,Surface Defect,High,Line C,68,Emma Martinez
+1139,18-05-2024,Conveyor belt jammed,Assembly Defect,High,Line D,275,Sophia White
+1140,19-05-2024,Corroded electrical wiring,Electrical Defect,Low,Line E,35,Emma Martinez
+1141,20-05-2024,Loose pipe connections,Mechanical Defect,Medium,Line C,86,Michael Johnson
+1142,21-05-2024,Surface cracks on metal sheet,Surface Defect,Low,Line B,130,Emily Smith
+1143,22-05-2024,Overheated motor,Mechanical Defect,High,Line A,129,Emma Martinez
+1144,23-05-2024,Overheated motor,Mechanical Defect,Low,Line B,297,Noah Lee
+1145,24-05-2024,Defective circuit board,Electrical Defect,High,Line C,54,Sophia White
+1146,25-05-2024,Unstable robotic arm movement,Mechanical Defect,Medium,Line C,19,Emma Martinez
+1147,26-05-2024,Broken weld joints in frame,Structural Defect,Low,Line C,30,Olivia Taylor
+1148,27-05-2024,Corroded electrical wiring,Electrical Defect,Low,Line B,152,Emily Smith
+1149,28-05-2024,Unstable robotic arm movement,Mechanical Defect,Low,Line E,45,Ava Garcia
+1150,29-05-2024,Loose fittings in hydraulic system,Structural Defect,Medium,Line D,81,Michael Johnson
+1151,30-05-2024,Improperly welded joints,Structural Defect,Low,Line C,128,James Brown
+1152,31-05-2024,Overheated motor,Mechanical Defect,High,Line D,49,Emily Smith
+1153,01-06-2024,Loose pipe connections,Mechanical Defect,High,Line B,70,Sophia White
+1154,02-06-2024,Chipped edges on plastic casing,Surface Defect,Medium,Line E,245,John Doe
+1155,03-06-2024,Paint peeling off component,Surface Defect,High,Line A,223,Noah Lee
+1156,04-06-2024,Loose fittings in hydraulic system,Structural Defect,Medium,Line C,206,Ava Garcia
+1157,05-06-2024,Electrical short circuit in panel,Electrical Defect,Low,Line D,158,Sophia White
+1158,06-06-2024,Leaking coolant system,Mechanical Defect,High,Line B,241,Liam Wilson
+1159,07-06-2024,Loose fittings in hydraulic system,Structural Defect,High,Line C,22,Sophia White
+1160,08-06-2024,Excessive vibration in machinery,Mechanical Defect,High,Line B,86,Michael Johnson
+1161,09-06-2024,Broken weld joints in frame,Structural Defect,Low,Line A,106,James Brown
+1162,10-06-2024,Electrical short circuit in panel,Electrical Defect,Low,Line B,129,Olivia Taylor
+1163,11-06-2024,Defective packaging seal,Assembly Defect,Medium,Line C,84,Michael Johnson
+1164,12-06-2024,Defective circuit board,Electrical Defect,High,Line E,16,Michael Johnson
+1165,13-06-2024,Corroded electrical wiring,Electrical Defect,High,Line B,144,Ava Garcia
+1166,14-06-2024,Sensor failure in automation system,Electrical Defect,Low,Line D,84,Noah Lee
+1167,15-06-2024,Defective packaging seal,Assembly Defect,Medium,Line A,278,Emma Martinez
+1168,16-06-2024,Broken weld joints in frame,Structural Defect,Low,Line E,97,Michael Johnson
+1169,17-06-2024,Improperly welded joints,Structural Defect,Low,Line E,92,Sophia White
+1170,18-06-2024,Defective packaging seal,Assembly Defect,High,Line B,73,Emily Smith
+1171,19-06-2024,Misaligned conveyor belt,Assembly Defect,Low,Line C,71,Olivia Taylor
+1172,20-06-2024,Missing screws in assembly,Assembly Defect,Medium,Line B,229,Liam Wilson
+1173,21-06-2024,Leaking coolant system,Mechanical Defect,Medium,Line C,159,Sophia White
+1174,22-06-2024,Conveyor belt jammed,Assembly Defect,Low,Line C,251,Olivia Taylor
+1175,23-06-2024,Leaking coolant system,Mechanical Defect,Medium,Line E,189,Sophia White
+1176,24-06-2024,Leaking coolant system,Mechanical Defect,Low,Line E,200,Liam Wilson
+1177,25-06-2024,Overheated motor,Mechanical Defect,High,Line E,89,Sophia White
+1178,26-06-2024,Paint peeling off component,Surface Defect,Low,Line B,229,Sophia White
+1179,27-06-2024,Loose fittings in hydraulic system,Structural Defect,Medium,Line A,160,Liam Wilson
+1180,28-06-2024,Conveyor belt jammed,Assembly Defect,Medium,Line A,120,Liam Wilson
+1181,29-06-2024,Improperly welded joints,Structural Defect,High,Line D,20,Noah Lee
+1182,30-06-2024,Defective circuit board,Electrical Defect,Low,Line B,134,Ava Garcia
+1183,01-07-2024,Overheated motor,Mechanical Defect,Low,Line A,235,Olivia Taylor
+1184,02-07-2024,Excessive vibration in machinery,Mechanical Defect,High,Line C,63,Ava Garcia
+1185,03-07-2024,Defective packaging seal,Assembly Defect,Medium,Line B,97,Noah Lee
+1186,04-07-2024,Bent metal rods in frame,Structural Defect,High,Line B,48,Michael Johnson
+1187,05-07-2024,Paint peeling off component,Surface Defect,High,Line E,297,Liam Wilson
+1188,06-07-2024,Conveyor belt jammed,Assembly Defect,Medium,Line D,16,Michael Johnson
+1189,07-07-2024,Broken weld joints in frame,Structural Defect,High,Line D,120,James Brown
+1190,08-07-2024,Loose fittings in hydraulic system,Structural Defect,High,Line B,23,Liam Wilson
+1191,09-07-2024,Conveyor belt jammed,Assembly Defect,High,Line A,205,James Brown
+1192,10-07-2024,Sensor failure in automation system,Electrical Defect,Low,Line A,283,Sophia White
+1193,11-07-2024,Loose fittings in hydraulic system,Structural Defect,Medium,Line D,32,Emma Martinez
+1194,12-07-2024,Defective packaging seal,Assembly Defect,Low,Line B,179,Emily Smith
+1195,13-07-2024,Paint peeling off component,Surface Defect,Medium,Line C,168,Emma Martinez
+1196,14-07-2024,Defective circuit board,Electrical Defect,Low,Line E,156,Michael Johnson
+1197,15-07-2024,Corroded electrical wiring,Electrical Defect,Medium,Line D,108,John Doe
+1198,16-07-2024,Surface cracks on metal sheet,Surface Defect,Low,Line A,200,James Brown
+1199,17-07-2024,Missing screws in assembly,Assembly Defect,Low,Line B,198,Emily Smith
+1200,18-07-2024,Loose pipe connections,Mechanical Defect,Low,Line B,164,Sophia White
